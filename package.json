@@ -1,0 +1,26 @@
+{
+  "name": "recipes-app",
+  "version": "1.0.0",
+  "description": "A recipes app with Node.js, Express, and MongoDB",
+  "main": "back-end/server.js",
+  "scripts": {
+    "start": "node back-end/server.js",
+    "test": "echo \"No tests specified\" && exit 0",
+    "build": "echo \"No build step required for now\"",
+    "import": "mongoimport --db RecipeDB --collection recipes --file back-end/data/recipes.json --jsonArray --drop"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "recipes",
+    "app"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.17.0"
+  }
+}

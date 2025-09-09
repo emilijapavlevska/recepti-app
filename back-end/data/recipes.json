@@ -1,0 +1,286 @@
+[
+  {
+  "name": "Tuna Sandwich",
+  "ingredients": [
+    "tuna",
+    "bread",
+    "mayonnaise",
+    "lettuce"
+  ],
+  "category": "Sandwich",
+  "calories": 450,
+  "image": "https://www.recipetineats.com/tachyon/2023/08/Tuna-sandwich_2.jpg?resize=900%2C1125&zoom=0.72",
+  "preparation": "Mix tuna with mayonnaise. Spread on bread slices. Add lettuce, top with another slice of bread, and serve."
+},
+{
+  "name": "Greek Salad",
+  "ingredients": [
+    "tomato",
+    "cucumber",
+    "feta",
+    "olives"
+  ],
+  "category": "Salad",
+  "calories": 300,
+  "image": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2018/08/Greek-Salad-6-1-720x1080.jpg",
+  "preparation": "Chop tomatoes and cucumbers. Combine in a bowl with olives and feta cheese. Drizzle with olive oil and season with salt."
+},
+{
+  "name": "Pasta Carbonara",
+  "ingredients": [
+    "pasta",
+    "eggs",
+    "bacon",
+    "parmesan"
+  ],
+  "category": "Pasta",
+  "calories": 600,
+  "image": "https://static01.nyt.com/images/2021/02/14/dining/carbonara-horizontal/carbonara-horizontal-master768-v2.jpg?quality=75&auto=webp",
+  "preparation": "Cook pasta until al dente. Fry bacon until crispy. Beat eggs and mix with grated parmesan. Combine pasta with bacon, remove from heat, and stir in egg mixture to create a creamy sauce."
+},
+{
+  "name": "Vegetable Soup",
+  "ingredients": [
+    "carrot",
+    "potato",
+    "celery",
+    "onion"
+  ],
+  "category": "Soup",
+  "calories": 200,
+  "image": "https://cdn.loveandlemons.com/wp-content/uploads/2014/10/homemade-vegetable-soup-654x1024.jpg",
+  "preparation": "Chop all vegetables into small pieces. Saut├й onion and celery for 5 minutes. Add carrots, potatoes, and vegetable broth. Simmer for 30 minutes until vegetables are tender."
+},
+{
+  "name": "Baked Fish with Vegetables",
+  "ingredients": [
+    "fish fillet",
+    "zucchini",
+    "bell pepper",
+    "olive oil"
+  ],
+  "category": "Main Course",
+  "calories": 400,
+  "image": "https://www.31daily.com/wp-content/uploads/2018/03/md-sheetpan-fish-scaled.jpg"
+},
+{
+  "name": "Pancakes",
+  "ingredients": [
+    "flour",
+    "milk",
+    "eggs",
+    "sugar"
+  ],
+  "category": "Dessert",
+  "calories": 350,
+  "image": "https://www.inspiredtaste.net/wp-content/uploads/2016/07/Pancake-Recipe-1-1200.jpg"
+},
+{
+  "name": "Vegan Burrito",
+  "ingredients": [
+    "black beans",
+    "rice",
+    "avocado",
+    "tortilla"
+  ],
+  "category": "Vegan",
+  "calories": 450,
+  "image": "https://cdn.loveandlemons.com/wp-content/uploads/2023/05/vegan-burrito-1-580x831.jpg"
+},
+{
+  "name": "Fruit Salad",
+  "ingredients": [
+    "apple",
+    "banana",
+    "orange",
+    "grapes"
+  ],
+  "category": "Dessert",
+  "calories": 200,
+  "image": "https://cdn.loveandlemons.com/wp-content/uploads/2025/06/fruit-salad-recipe-580x705.jpg"
+},
+{
+  "name": "Roasted Chicken with Rice",
+  "ingredients": [
+    "chicken",
+    "rice",
+    "carrot",
+    "peas"
+  ],
+  "category": "Main Course",
+  "calories": 550,
+  "image": "https://littlesunnykitchen.com/wp-content/uploads/Oven-Baked-Chicken-and-Rice-recipe-1-800x1200.jpg"
+},
+{
+  "name": "Spaghetti Bolognese",
+  "ingredients": [
+    "spaghetti",
+    "ground beef",
+    "tomato sauce",
+    "onion",
+    "celery"
+  ],
+  "category": "Pasta",
+  "calories": 650,
+  "image": "https://www.recipetineats.com/tachyon/2018/07/Spaghetti-Bolognese.jpg?resize=900%2C1260&zoom=0.72"
+},
+{
+  "name": "Guacamole",
+  "ingredients": [
+    "avocado",
+    "lime",
+    "onion",
+    "cilantro"
+  ],
+  "category": "Appetizer",
+  "calories": 250,
+  "image": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2019/04/Guacamole-3-2-720x1080.jpg"
+},
+{
+  "name": "Spinach Omelette",
+  "ingredients": [
+    "eggs",
+    "spinach",
+    "cheese",
+    "tomato"
+  ],
+  "category": "Breakfast",
+  "calories": 300,
+  "image": "https://www.thetakeiteasychef.com/wp-content/uploads/2017/04/SO-Insta.jpg"
+},
+{
+  "name": "Lasagna",
+  "ingredients": [
+    "lasagna sheets",
+    "ground beef",
+    "cheese",
+    "tomato sauce"
+  ],
+  "category": "Main Course",
+  "calories": 700,
+  "image": "https://www.spendwithpennies.com/wp-content/uploads/2022/12/1200-Lasagna-SpendWithPennies-24-1-800x1200.jpeg"
+},
+{
+  "name": "Chicken Caesar Salad",
+  "ingredients": [
+    "chicken breast",
+    "romaine lettuce",
+    "parmesan",
+    "croutons"
+  ],
+  "category": "Salad",
+  "calories": 350,
+  "image": "https://s23209.pcdn.co/wp-content/uploads/2023/01/220905_DD_Chx-Caesar-Salad_051-768x1152.jpg"
+},
+{
+  "name": "Chocolate Cake",
+  "ingredients": [
+    "flour",
+    "sugar",
+    "cocoa",
+    "eggs"
+  ],
+  "category": "Dessert",
+  "calories": 500,
+  "image": "https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-4.jpg",
+  "preparation": "Mix all ingredients, bake for 30 minutes."
+},
+{
+  "name": "Pizza Margherita",
+  "ingredients": [
+    "pizza dough",
+    "tomato sauce",
+    "mozzarella",
+    "basil"
+  ],
+  "category": "Main Course",
+  "calories": 700,
+  "image": "https://ooni.com/cdn/shop/articles/20220211142347-margherita-9920_ba86be55-674e-4f35-8094-2067ab41a671.jpg?v=1737104576&width=1080",
+  "preparation": "Spread tomato sauce, add mozzarella and basil. Bake for 15 minutes."
+},
+{
+  "name": "Avocado Toast",
+  "ingredients": [
+    "bread",
+    "avocado",
+    "lemon",
+    "salt",
+    "pepper"
+  ],
+  "category": "Breakfast",
+  "calories": 250,
+  "image": "https://www.allrecipes.com/thmb/8NccFzsaq0_OZPDKmf7Yee-aG78=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AvocadoToastwithEggFranceC4x3-bb87e3bbf1944657b7db35f1383fabdb.jpg",
+  "preparation": "Toast bread, mash avocado with lemon, spread on top."
+},
+{
+  "name": "Quinoa Salad",
+  "ingredients": [
+    "quinoa",
+    "cucumber",
+    "tomato",
+    "feta",
+    "olive oil"
+  ],
+  "category": "Salad",
+  "calories": 300,
+  "image": "https://cookieandkate.com/images/2017/08/best-quinoa-salad-recipe-3.jpg",
+  "preparation": "Cook quinoa, mix with chopped vegetables and feta."
+},
+{
+  "name": "Chicken Club Sandwich",
+  "ingredients": [
+    "bread",
+    "chicken breast",
+    "bacon",
+    "lettuce",
+    "tomato",
+    "mayonnaise"
+  ],
+  "category": "Sandwich",
+  "calories": 600,
+  "image": "https://www.budgetbytes.com/wp-content/uploads/2025/02/Chicken-Club-V1-800x1067.jpg",
+  "preparation": "Toast bread, layer chicken, bacon, lettuce, tomato, and mayo. Cut in half and serve."
+},
+{
+  "name": "Tomato Basil Soup",
+  "ingredients": [
+    "tomatoes",
+    "onion",
+    "garlic",
+    "basil",
+    "cream"
+  ],
+  "category": "Soup",
+  "calories": 250,
+  "image": "https://sugarspunrun.com/wp-content/uploads/2024/08/Fresh-Roasted-Tomato-Basil-Soup-7-of-9.jpg",
+  "preparation": "Cook tomatoes with onion and garlic, blend, add basil and cream."
+},
+{
+  "name": "Vegan Buddha Bowl",
+  "ingredients": [
+    "quinoa",
+    "chickpeas",
+    "avocado",
+    "spinach",
+    "carrots"
+  ],
+  "category": "Vegan",
+  "calories": 400,
+  "image": "https://www.noracooks.com/wp-content/uploads/2019/07/IMG_6602.jpg",
+  "preparation": "Arrange quinoa, veggies, and chickpeas in a bowl. Drizzle with dressing."
+},
+{
+  "name": "Stuffed Mushrooms",
+  "ingredients": [
+    "mushrooms",
+    "breadcrumbs",
+    "garlic",
+    "parsley",
+    "olive oil"
+  ],
+  "category": "Appetizer",
+  "calories": 180,
+  "image": "https://hips.hearstapps.com/hmg-prod/images/stuffed-mushrooms-lead-65202691734ba.jpg?resize=1200:*",
+  "preparation": "Fill mushroom caps with breadcrumb mixture. Bake for 20 minutes."
+  }
+]

@@ -1,0 +1,78 @@
+/* Фонтови */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #f7fcfd, #ffffff);
+}
+
+/* Заглавие */
+h1 {
+  font-weight: 700;
+  color: #2c3e50;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Картички */
+.recipe-card {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 0.5rem;
+}
+
+.recipe-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0.75rem 1.5rem rgba(0,0,0,0.1);
+}
+
+/* Слики во картички */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* Текст во картички */
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* Копчиња */
+.btn-primary,
+.btn-outline-primary {
+  font-weight: 500;
+  border-radius: 0.3rem;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+}
+
+.btn-outline-primary:hover {
+  background-color: #3498db;
+  color: #fff;
+}
+
+/* Модал слика */
+.modal-body img {
+  border-radius: 0.5rem;
+}
+
+/* Простор околу резултати */
+#results {
+  margin-bottom: 2rem;
+}
